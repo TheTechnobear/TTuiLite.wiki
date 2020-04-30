@@ -1,7 +1,9 @@
 ## Installation
 
 The installation is in 2 parts... 
+
 part 1 - install FATES distribution and configure it
+
 part 2 - install orac / sidekick etc.
 
 This has been tested on a terminal tedium running the FATES install.
