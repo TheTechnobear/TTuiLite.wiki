@@ -61,7 +61,7 @@ ssh we@norns.local (password: sleep)
 c) run the installer
 copy n' paste the following command to your tt, and press enter
 ```
-sudo curl https://thetechnobear.github.io/apt-norns/install.sh | sh
+sudo curl https://thetechnobear.github.io/apt-tt/install.sh | sh
 ```
 
 Thats it your done, subsequent updates can be done directly from Sidekick (see below).
